@@ -43,7 +43,7 @@ Tools:Microsoft Excel, Power Query, PivotTables
 
 Analysed over 60,000 sales records to identify revenue trends, product performance, customer segments and regional sales patterns. Developed an interactive dashboard and executive-style presentation.
 
-### 3. Berlin Business Analysis
+### 3. Berlin Business Analysis (https://github.com/Bolarinwa-Aluko/Berlin-Business-Analysis/blob/main/README.md)
 Tools:ower BI, Power Query, DAX
 
 Analysed 1,000 companies in Berlin with a combined revenue of €346.73 billion, examining business performance across industries, company sizes and workforce categories.
