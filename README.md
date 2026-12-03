@@ -33,7 +33,7 @@ I enjoy working with data, exploring business challenges and developing analytic
 
 ## 📂 Featured Projects
 
-### 1. E-Commerce Operations & Delivery Analysis
+### 1. E-Commerce Operations & Delivery Analysis (https://github.com/Bolarinwa-Aluko/E-Commerce-Operations-Delivery-Analysis/blob/main/Ecommerce%20project.pbix)
 Tools:Excel, Power BI, Power Query, DAX
 
 Analysed 50,000 e-commerce orders to evaluate customer behaviour, order performance, warehouse operations and delivery efficiency. Developed interactive dashboards to uncover operational insights and support data-driven business decisions.
