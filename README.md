@@ -66,7 +66,7 @@ Analysed 1,000 companies in Berlin with a combined revenue of €346.73 billion,
 I'm always open to connecting with fellow data professionals, collaborating on interesting projects and exploring opportunities to apply data analytics to real world business challenges.
 
 - LinkedIn: (https://linkedin.com/in/bolarinwa-aluko)
-- Email:alukob56@gmail.com
+- Email: alukob56@gmail.com
 
 ---
 
