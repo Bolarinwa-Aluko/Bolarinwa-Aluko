@@ -1,8 +1,8 @@
 # Hi, I'm Bolarinwa Aluko 👋
 
-### Data Analyst | Business Intelligence | Economics Graduate
+### Data Analyst | Business Intelligence Analyst
 
-I'm a Data Analyst passionate about transforming raw data into meaningful insights that support informed business decisions. With an academic background in Economics and postgraduate studies in Business Administration, I combine analytical thinking and business knowledge to understand problems, identify trends and communicate actionable insights.
+I'm a Data Analyst passionate about transforming raw data into meaningful insights that support informed business decisions. With an academic background in Economics and Business Administration, I combine analytical thinking and business knowledge to understand problems, identify trends and communicate actionable insights.
 
 I enjoy working with data, exploring business challenges and developing analytical solutions that help organisations understand their performance and make better decisions.
 
